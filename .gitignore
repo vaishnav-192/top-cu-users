@@ -1,0 +1,19 @@
+# Excel files (source + generated)
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+
+# Excel temporary/lock files
+~$*.xls*
+
+# Python virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Editor/OS noise
+.vscode/
+.DS_Store
